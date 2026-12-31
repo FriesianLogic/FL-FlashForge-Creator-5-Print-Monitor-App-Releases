@@ -2,7 +2,11 @@
 
 **[Browse all releases](https://github.com/FriesianLogic/FL-FlashForge-Creator-5-Print-Monitor-App-Releases/releases)**
 
-This is the official downloads page from Friesian Logic LLC. Choose [Android](https://github.com/FriesianLogic/FL-FlashForge-Creator-5-Print-Monitor-App-Releases/releases/tag/android-v0.4.0), [Windows](https://github.com/FriesianLogic/FL-FlashForge-Creator-5-Print-Monitor-App-Releases/releases/tag/desktop-v0.4.0) or [Ubuntu Linux](https://github.com/FriesianLogic/FL-FlashForge-Creator-5-Print-Monitor-App-Releases/releases/tag/ubuntu-v0.4.0) for version 0.4.0. The Android APK is signed. Desktop prereleases are unsigned. No source code is distributed here.
+Choose your download below. The Android APK is signed. The desktop prereleases are unsigned. Each page includes installation instructions and a checksum.
+
+- [Android 0.4.1](https://github.com/FriesianLogic/FL-FlashForge-Creator-5-Print-Monitor-App-Releases/releases/tag/android-v0.4.1)
+- [Windows x64 0.4.0 Preview 2](https://github.com/FriesianLogic/FL-FlashForge-Creator-5-Print-Monitor-App-Releases/releases/tag/windows-v0.4.0-pre2)
+- [Ubuntu 24.04 x64 0.4.0 Preview 2](https://github.com/FriesianLogic/FL-FlashForge-Creator-5-Print-Monitor-App-Releases/releases/tag/ubuntu-v0.4.0-pre2)
 
 ## Android phones and tablets
 
